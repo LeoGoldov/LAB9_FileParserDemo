@@ -1,0 +1,11 @@
+﻿  moc fileparser.h
+  moc mainwindow.h
+  mainwindow.cpp
+  fileparser.cpp
+  main.cpp
+  qrc_FileParserDemo.cpp
+  moc_fileparser.cpp
+  moc_mainwindow.cpp
+  FileParserDemo.vcxproj -> C:\Users\Вячеслав\source\repos\FileParserDemo\x64\Debug\FileParserDemo.exe
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.
